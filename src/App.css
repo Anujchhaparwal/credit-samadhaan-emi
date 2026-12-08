@@ -1,0 +1,147 @@
+.container {
+  max-width: 1050px;
+  margin: 65px auto;
+  padding: 0 24px;
+}
+
+.page-title {
+  text-align: center;
+  font-size: 36px;
+  color: #173d70;
+  margin-bottom: 35px;
+}
+
+.calculator {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: white;
+  border: 1px solid #e5eaf0;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(20, 45, 80, 0.07);
+}
+
+.input-section,
+.result-section {
+  padding: 30px;
+}
+
+.input-section h2 {
+  color: #173d70;
+  margin-bottom: 25px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d9e0e9;
+  border-radius: 8px;
+  outline: none;
+}
+
+.form-group input:focus {
+  border-color: #245a9b;
+}
+
+.calculate-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #239d69;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.calculate-btn:hover {
+  background: #188253;
+}
+
+.result-section {
+  background: #f3f7fc;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.result-heading {
+  background: #e5effb;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+.result-heading p {
+  color: #245a9b;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.result-heading h2 {
+  color: #173d70;
+  font-size: 30px;
+  margin-top: 12px;
+  overflow-wrap: anywhere;
+}
+
+.result-details {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.result-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  color: #687587;
+  font-size: 14px;
+}
+
+.result-row strong {
+  color: #26364a;
+  text-align: right;
+}
+
+.total-row {
+  padding-top: 20px;
+  border-top: 1px solid #d9e2ec;
+  font-size: 16px;
+}
+
+.total-row strong {
+  color: #239d69;
+}
+
+@media (max-width: 700px) {
+  .container {
+    margin: 40px auto;
+    padding: 0 16px;
+  }
+
+  .page-title {
+    font-size: 30px;
+  }
+
+  .calculator {
+    grid-template-columns: 1fr;
+  }
+
+  .input-section,
+  .result-section {
+    padding: 25px;
+  }
+}
